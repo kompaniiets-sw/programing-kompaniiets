@@ -72,19 +72,16 @@ int main(void)
 	double radius = 0.0;
 	double result = 0.0;
 	char command = '\0';
-
 	// 2: вводимо радіус з перевіркою
 	if (!read_double("Введіть радіус r (r > 0): ", &radius) || radius <= 0.0) {
 		printf("Помилка: радіус має бути додатним числом!\n");
 		return 1;
 	}
-
 	// 3: тепер вводимо команду з перевіркою
 	if (!read_command("Введіть команду (l, s або v): ", &command)) {
 		printf("Помилка: команда має бути одним символом!\n");
 		return 1;
 	}
-
 	// 4: вибір формули за командою
 	switch (command) {
 	case 'l':
@@ -103,6 +100,5 @@ int main(void)
 		printf("Помилка: невідома команда '%c'!\n", command);
 		return 1;
 	}
-
 	return 0;
 }
